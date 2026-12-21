@@ -116,12 +116,14 @@ I just loved this style of project and wanted to make one myself.
 You made it to the bottom.
 
 Unfortunately, there is no reward.
+
 (Editor note- there is, send this to me and you get a reward. If you know me, you know what the reward will be)
 
 Thanks for visiting though!
 
+<img src="./game-over.gif" width="100%" alt="Game over"/>
 </details>
 
-<img src="./game-over.gif" width="100%" alt="Game over"/>
+
 
 *Saving progress... please don't turn off the computer.*
