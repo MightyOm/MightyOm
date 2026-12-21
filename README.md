@@ -122,6 +122,6 @@ Thanks for visiting though!
 
 </details>
 
-<img src="./assets/game-over.gif" width="100%" alt="Game over"/>
+<img src="./game-over.gif" width="100%" alt="Game over"/>
 
 *Saving progress... please don't turn off the computer.*
