@@ -1,8 +1,8 @@
-# PLAYER 1: PRANAV
+# Player 1: Eminom (looking for player 2)
 
 <img src="./assets/banner.png" width="100%" />
 
-Hey! I'm Pranav.
+Hey! I'm Eminom.
 
 I spend a questionable amount of time messing around with code, games, and music. Sometimes all three at once.
 
