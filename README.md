@@ -1,6 +1,6 @@
 # Player 1: Eminom (looking for player 2)
 
-<img src="./assets/banner.png" width="100%" />
+<img src="./banner.png" width="100%" />
 
 Hey! I'm Eminom.
 
