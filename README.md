@@ -68,7 +68,7 @@ Not necessarily mastered. Just collected along the way. I'm a collector of sorts
 
 ---
 
-## 🧩 ACTIVE QUESTS
+## 🧩 QUESTS
 
 
 **[DigiClock]**
